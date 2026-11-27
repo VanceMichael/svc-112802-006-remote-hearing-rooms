@@ -15,6 +15,23 @@
         "2026-12-05T03:00Z",
         "2026-12-05T07:00Z"
       ]
+    },
+    "minutes": {
+      "presentation": 45,
+      "closed-witness": 35
+    },
+    "languages": {
+      "presentation": [
+        "zh-en"
+      ],
+      "closed-witness": [
+        "zh-en",
+        "en-mi"
+      ]
+    },
+    "zones": {
+      "side-x": "Australia/Melbourne",
+      "side-y": "Pacific/Auckland"
     }
   },
   {
