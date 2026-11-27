@@ -1,0 +1,23 @@
+[
+  {
+    "id": "IT-3",
+    "languages": [
+      "zh-en"
+    ],
+    "separation": [
+      "side-x"
+    ],
+    "fromAt": "2026-12-05T03:00Z",
+    "until": "2026-12-05T05:00Z"
+  },
+  {
+    "id": "IT-4",
+    "languages": [
+      "zh-en",
+      "en-mi"
+    ],
+    "separation": [],
+    "fromAt": "2026-12-05T03:30Z",
+    "until": "2026-12-05T06:30Z"
+  }
+]

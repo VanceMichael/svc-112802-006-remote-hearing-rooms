@@ -1,0 +1,34 @@
+[
+  {
+    "id": "CO-1",
+    "room": "R90",
+    "host": "link-AU",
+    "hearing": "H-77",
+    "segment": "closed-witness",
+    "event": "开启"
+  },
+  {
+    "id": "CO-2",
+    "room": "R90",
+    "host": "link-AU",
+    "hearing": "H-77",
+    "segment": "closed-witness",
+    "event": "关闭"
+  },
+  {
+    "id": "CO-3",
+    "room": "R90",
+    "host": "link-NZ",
+    "hearing": "H-78",
+    "segment": "presentation",
+    "event": "开启"
+  },
+  {
+    "id": "CO-4",
+    "room": "R90",
+    "host": "link-NZ",
+    "hearing": "H-77",
+    "segment": "presentation",
+    "event": "预约待复核"
+  }
+]

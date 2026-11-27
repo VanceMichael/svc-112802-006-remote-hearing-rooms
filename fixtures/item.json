@@ -1,0 +1,33 @@
+[
+  {
+    "id": "DOC-5",
+    "caseId": "A-50",
+    "segment": "presentation",
+    "scope": [
+      "side-x",
+      "side-y"
+    ],
+    "v": 1
+  },
+  {
+    "id": "DOC-6",
+    "caseId": "A-50",
+    "segment": "closed-witness",
+    "scope": [
+      "panel",
+      "witness"
+    ],
+    "v": 1
+  },
+  {
+    "id": "DOC-7",
+    "caseId": "A-50",
+    "segment": "presentation",
+    "scope": [
+      "side-x",
+      "side-y"
+    ],
+    "v": 2,
+    "replaces": "DOC-5"
+  }
+]
