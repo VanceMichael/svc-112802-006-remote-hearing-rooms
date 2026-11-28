@@ -8,6 +8,7 @@
   "type": "module",
   "scripts": {
     "records": "node lib/inspect.mjs",
+    "start": "node lib/app.mjs",
     "test": "node --test"
   }
 }
